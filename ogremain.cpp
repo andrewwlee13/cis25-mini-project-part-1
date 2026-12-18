@@ -18,7 +18,9 @@ int main(){
     while(Falcon.active){
 
     Falcon.tryMove();
-    SB1.updateMap();
+    // SB1.updateMap();  // debug: Cursor Grok 4.6
+    if(!Falcon.active) break;  // debug: Cursor Grok 4.6
+    SB1.updateMap();  // debug: Cursor Grok 4.6
     
     }
 
