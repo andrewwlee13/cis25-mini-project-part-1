@@ -35,13 +35,19 @@ bool Player:: tryMove(){
     cin >> key;
     print("");
 
-    if(key != 'w' && key != 'a' && key != 's' && key != 'd'){
-        return false;
-    };
-
-    if(key == 'p'){
-        active = false;
-    };
+    // if(key != 'w' && key != 'a' && key != 's' && key != 'd'){  // debug: Cursor Grok 4.6
+    //     return false;  // debug: Cursor Grok 4.6
+    // };  // debug: Cursor Grok 4.6
+    // if(key == 'p'){  // debug: Cursor Grok 4.6
+    //     active = false;  // debug: Cursor Grok 4.6
+    // };  // debug: Cursor Grok 4.6
+    if(key == 'p'){  // debug: Cursor Grok 4.6
+        active = false;  // debug: Cursor Grok 4.6
+        return false;  // debug: Cursor Grok 4.6
+    };  // debug: Cursor Grok 4.6
+    if(key != 'w' && key != 'a' && key != 's' && key != 'd'){  // debug: Cursor Grok 4.6
+        return false;  // debug: Cursor Grok 4.6
+    };  // debug: Cursor Grok 4.6
 
     int newy = y;
     int newx = x;
@@ -151,12 +157,14 @@ void Room::editMap(){
     int x = player->getx();
     int y = player->gety();
     
-    for(int i = y - 1; i < y + 1; i++){
+    // for(int i = y - 1; i < y + 1; i++){  // debug: Cursor Grok 4.6
+    for(int i = y - 1; i <= y + 1; i++){  // debug: Cursor Grok 4.6
         if(map[i][x] == '@'){
         map[i][x] = ' ';
         };
     };
-    for(int j = x - 1; j < x + 1; j++){
+    // for(int j = x - 1; j < x + 1; j++){  // debug: Cursor Grok 4.6
+    for(int j = x - 1; j <= x + 1; j++){  // debug: Cursor Grok 4.6
         if(map[y][j] == '@'){
         map[y][j] = ' ';
         };
